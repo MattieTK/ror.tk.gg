@@ -18,6 +18,12 @@
       "~/*": ["./src/*"]
     }
   },
-  "include": ["src", "vite.config.ts", "wrangler.jsonc"],
+  "include": [
+    "src",
+    "vite.config.ts",
+    "cloudflare.config.ts",
+    "wrangler.jsonc",
+    ".cloudflare/types"
+  ],
   "exclude": ["node_modules", "dist", ".wrangler"]
 }
